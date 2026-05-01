@@ -100,7 +100,53 @@ EMAIL_PASS=
 GDRIVE_ROOT_FOLDER_ID=
 ```
 
-An example template is included in [backend/.env.example](D:\مشروع التخرج\Graduation project\backend\.env.example).
+An example template is included in [`backend/.env.example`](backend/.env.example).
+
+## Screenshots
+
+### Supervisor Experience
+
+#### Supervisor Dashboard
+
+![Supervisor Dashboard](screenshots/07-supervisor-dashboard.jpg)
+
+The supervisor dashboard highlights supervised teams, recent activity, and upcoming discussions in one overview.
+
+#### Teams Overview
+
+![Supervised Teams Overview](screenshots/02-supervised-teams-overview.jpg)
+
+![Supervised Teams Sidebar](screenshots/03-supervised-teams-sidebar.jpg)
+
+Supervisors can monitor multiple teams, track progress percentages, and quickly open team details.
+
+#### Team Tasks
+
+![Team Tasks](screenshots/01-team-tasks.jpg)
+
+Task management includes assignees, deadlines, reminders, and status tracking for each team item.
+
+### Student Experience
+
+#### Student Dashboard
+
+![Student Dashboard](screenshots/08-student-dashboard.jpg)
+
+Students can view project progress, personal tasks, team information, and calendar activity from a single page.
+
+#### Project Files
+
+![Student Files Compact View](screenshots/04-student-files-compact.jpg)
+
+![Student Files Expanded View](screenshots/05-student-files-expanded.jpg)
+
+The file area supports listing shared project documents, sorting uploads, downloading files, and role-based deletion.
+
+#### Discussion Area
+
+![Student Discussion](screenshots/06-student-discussion.jpg)
+
+The discussion module provides a structured chat space for student collaboration and team-supervisor communication.
 
 ## Setup
 
@@ -177,3 +223,7 @@ Examples of available backend areas:
 ## License
 
 This project is shared for educational and portfolio purposes.
+
+
+
+
